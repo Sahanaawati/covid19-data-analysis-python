@@ -1,0 +1,128 @@
+# COVID-19 Data Analysis Project
+
+## 📊 Project Overview
+
+This project performs exploratory data analysis on global COVID-19 data using Python.
+The goal of this project is to analyze trends in confirmed cases, deaths, and recoveries across different countries and visualize important insights.
+
+The project uses data visualization techniques to better understand how COVID-19 spread globally.
+
+---
+
+## 🛠 Technologies Used
+
+* Python
+* Pandas
+* Matplotlib
+* Seaborn
+
+---
+
+## 📂 Project Structure
+
+```
+COVID-19-Data-Analysis
+│
+├── datasets
+│   └── covid_19_clean_complete.csv
+│
+├── visuals
+│   ├── cases_trend.png
+│   ├── top_countries.png
+│   ├── death_rate.png
+│   ├── recovery_rate.png
+│   └── heatmap.png
+│
+├── covid_analysis.py
+└── README.md
+```
+
+---
+
+## 📈 Visualizations Generated
+
+### 1️⃣ Global COVID-19 Trend
+
+Shows how confirmed cases increased globally over time.
+
+### 2️⃣ Top 10 Countries by Confirmed Cases
+
+Displays the countries with the highest number of confirmed COVID-19 cases.
+
+### 3️⃣ Death Rate by Country
+
+Analyzes which countries experienced the highest death rates.
+
+### 4️⃣ Recovery Rate by Country
+
+Shows which countries had the highest recovery rates.
+
+### 5️⃣ Correlation Heatmap
+
+Shows the relationship between:
+
+* Confirmed cases
+* Deaths
+* Recoveries
+* Active cases
+
+---
+
+## ▶️ How to Run the Project
+
+1. Clone the repository
+
+```
+git clone https://github.com/yourusername/COVID-19-Data-Analysis.git
+```
+
+2. Navigate to the project folder
+
+```
+cd COVID-19-Data-Analysis
+```
+
+3. Install required libraries
+
+```
+pip install pandas matplotlib seaborn
+```
+
+4. Run the Python script
+
+```
+python covid_analysis.py
+```
+
+The visualizations will be saved in the **visuals** folder.
+
+---
+
+## 📊 Dataset
+
+The dataset used for this project contains global COVID-19 statistics including:
+
+* Confirmed Cases
+* Deaths
+* Recoveries
+* Active Cases
+* Country and Region Data
+
+---
+
+## 🎯 Project Purpose
+
+This project was created to practice:
+
+* Data cleaning
+* Data analysis
+* Data visualization
+* Working with real-world datasets
+
+---
+
+## 👩‍💻 Author
+
+**Sahana Awati**
+
+Aspiring Data Analyst | Python Enthusiast | Final Year Student
